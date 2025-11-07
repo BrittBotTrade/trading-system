@@ -1,0 +1,75 @@
+# ============================================================================
+# CRITICAL: Protect API Keys and Sensitive Data
+# ============================================================================
+
+# Configuration files with API keys
+config.py
+.env
+*.env
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+logs/
+trading_system.log
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
+venv/
+env/
+ENV/
+.venv
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+temp/
+tmp/
+
+# Backup files
+*.bak
+*.backup
+backup/
+
+# Model files (can be large)
+models/*.pkl
+models/*.h5
+*.joblib
+
+# Data files (if large)
+data/*.csv
+data/*.parquet
+
+# Test outputs
+test_results/
+coverage/
+.pytest_cache/
+
+# Jupyter notebooks checkpoints
+.ipynb_checkpoints/
+
+# Distribution / packaging
+build/
+dist/
+*.egg-info/
